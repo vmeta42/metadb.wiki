@@ -9,7 +9,7 @@
    张虎：docker hub增加相应开源项目的镜像地址；  
 
    陶钧:  
-     * 精简metadb系统，ddl：6月30日；
+     * 精简metadb系统，ddl：6月30日；  
      * 基于docker实现简化部署流程；  
 
    马良：  
