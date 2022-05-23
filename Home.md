@@ -1,14 +1,10 @@
 # Welcome to the metadb wiki!
-----
 # Community Meetings
-----
 ## Meeting Information
-----
-The community meeting runs bi-weekly on:
 
-Tuesday: 10:00 AM - 10:30 AM China Time
+**The community meeting runs bi-weekly on**:Tuesday: 10:00 AM - 10:30 AM China Time
 
-The meeting is typically comprised of 3 parts:
+**The meeting is typically comprised of 3 parts**:
 * Discuss  the project schedule.
 * Review and address concerns for any open pull requests.
 * Open discussion
