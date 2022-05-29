@@ -9,12 +9,12 @@
 * Review and address concerns for any open pull requests.
 * Open discussion
 
-**Meeting Agenda**: Read, comment, or add agenda items on the [Meeting Notes]
 **Meeting Invitation**:
+* Join Zoom Meeting：https://zoom.us/j/93065954343?pwd=SFNXSy9lcGNkZGR6Zi8xY2Zqdzk5QT09  
+* Meeting Number：930 6595 4343  
+* Access Code：xmg8MC  
 
-Join Zoom Meeting：https://zoom.us/j/93065954343?pwd=SFNXSy9lcGNkZGR6Zi8xY2Zqdzk5QT09
-Access Code：xmg8MC
-Meeting Number：930 6595 4343
+**Meeting Agenda**: Read, comment, or add agenda items on the [Meeting Notes]  
 ----
 ## Recordings
 | Meeting Date | Holder   | Recording                                                                               | Meeting Link                                                                                                           |
