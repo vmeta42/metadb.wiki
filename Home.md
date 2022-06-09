@@ -22,4 +22,4 @@
 | :----------- | :------- | :-------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------- |
 | 2022.5.10    | @Tao Jun | [Meeting_Notes_20220510](https://github.com/vmeta42/metadb/wiki/Meeting_Notes_20220510) | [link](https://mpf.21vianet.com/mxh5/h5-pass-video-meeting-web/?meetingInfoId=4753788070713344&meetingId=93832108603)  |
 | 2022.5.24    | @Tao Jun | [Meeting_Notes_20220524](https://github.com/vmeta42/metadb/wiki/Meeting_Notes_20220524)                                                                                        | [link]( https://mpf.21vianet.com/mxh5/h5-pass-video-meeting-web/?meetingInfoId=4771981530372096&meetingId=96226105937) |
-|20220607| @Tao Jun|[Meeting_Notes_20220608]()| [link](https://zoom.us/j/93065954343?pwd=SFNXSy9lcGNkZGR6Zi8xY2Zqdzk5QT09) |
+|20220607| @Tao Jun|[Meeting_Notes_20220608](https://github.com/vmeta42/metadb/wiki/Meeting_Notes_20220607)| [link](https://zoom.us/j/93065954343?pwd=SFNXSy9lcGNkZGR6Zi8xY2Zqdzk5QT09) |
