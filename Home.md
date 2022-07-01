@@ -12,7 +12,7 @@
 **Meeting Invitation**:
 * Join Zoom Meeting：https://zoom.us/j/93065954343?pwd=SFNXSy9lcGNkZGR6Zi8xY2Zqdzk5QT09  
 * Meeting Number：930 6595 4343  
-* Access Code：xmg8MC  
+* Access Code：12345678  
 
 **Meeting Agenda**: Read, comment, or add agenda items on the [Meeting Notes]  
 
