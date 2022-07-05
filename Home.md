@@ -24,3 +24,4 @@
 | 2022.5.24    | @Tao Jun | [Meeting_Notes_20220524](https://github.com/vmeta42/metadb/wiki/Meeting_Notes_20220524)                                                                                     |
 |20220607| @Tao Jun|[Meeting_Notes_20220607](https://github.com/vmeta42/metadb/wiki/Meeting_Notes_20220607)| 
 |20220621| @Tao Jun|[Meeting_Notes_20220621](https://github.com/vmeta42/metadb/wiki/Meeting_Notes_20220621)|
+|20220705| @Tao Jun|[Meeting_Notes_20220705](https://github.com/vmeta42/metadb/wiki/Meeting_Notes_20220705)|
