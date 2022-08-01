@@ -19,9 +19,9 @@
 |  MetaDB写入主数据并支持读取  | 陶钧、黄兴阁        | doing    |8月2日|
 | 前端页面、样式调整       | 陶钧         | doing     |8月2日|
 | MetaDB业务场景使用，并提出体验改善建议       | 马良         | doing      |8月2日|
-| 精简中间件ES               | 陶钧         |7月31日  |Done|
-| 精简中间件zookeeper             | 马良         | 7月31日    |Done|
-| 精简架构eventserver | 陶钧、黄兴阁 | 7月31日    |Done|
+| 精简中间件ES               | 陶钧         |Done  |7月31日|
+| 精简中间件zookeeper             | 马良         | Done    |7月31日|
+| 精简架构eventserver | 陶钧、黄兴阁 |  Done    |7月31日|
 
  
 **后续跟进工作**    
